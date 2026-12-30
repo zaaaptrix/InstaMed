@@ -1,0 +1,113 @@
+name,strength,medicine_type
+Paracetamol,500mg,tablet
+Paracetamol,650mg,tablet
+Dolo 650,650mg,tablet
+Crocin Advance,500mg,tablet
+Ibuprofen,400mg,tablet
+Combiflam,400mg/325mg,tablet
+Aspirin,75mg,tablet
+Disprin,325mg,tablet
+Cetirizine,10mg,tablet
+Levocetirizine,5mg,tablet
+Loratadine,10mg,tablet
+Fexofenadine,120mg,tablet
+Montelukast,10mg,tablet
+Azithromycin,250mg,tablet
+Azithromycin,500mg,tablet
+Amoxicillin,500mg,tablet
+Augmentin,625mg,tablet
+Ciprofloxacin,500mg,tablet
+Ofloxacin,200mg,tablet
+Metronidazole,400mg,tablet
+Pantoprazole,40mg,tablet
+Omeprazole,20mg,tablet
+Rabeprazole,20mg,tablet
+Famotidine,20mg,tablet
+Domperidone,10mg,tablet
+Ondansetron,4mg,tablet
+Loperamide,2mg,tablet
+Metformin,500mg,tablet
+Atorvastatin,10mg,tablet
+Amlodipine,5mg,tablet
+Losartan,50mg,tablet
+Telmisartan,40mg,tablet
+Levothyroxine,50mcg,tablet
+Vitamin C,500mg,tablet
+Vitamin D3,60000IU,tablet
+Calcium Carbonate,500mg,tablet
+Folic Acid,5mg,tablet
+Naproxen,500mg,tablet
+Diclofenac,50mg,tablet
+Aceclofenac,100mg,tablet
+Paracetamol,120mg/5ml,syrup
+Paracetamol,250mg/5ml,syrup
+Ambroxol,30mg/5ml,syrup
+Dextromethorphan,10mg/5ml,syrup
+Benadryl Cough Formula,100ml,syrup
+Cetirizine,5mg/5ml,syrup
+Ibuprofen,100mg/5ml,syrup
+Azithromycin,200mg/5ml,syrup
+Amoxicillin,125mg/5ml,syrup
+Antacid Oral Suspension,170ml,syrup
+Lactulose,10g/15ml,syrup
+Multivitamin Tonic,200ml,syrup
+Amoxicillin,250mg,capsule
+Amoxicillin,500mg,capsule
+Omeprazole,20mg,capsule
+Pantoprazole DSR,40mg/30mg,capsule
+Rabeprazole DSR,20mg/30mg,capsule
+Doxycycline,100mg,capsule
+Vitamin E,400mg,capsule
+Omega-3 Fish Oil,1000mg,capsule
+B-Complex Forte,1 cap,capsule
+Probiotic Blend,1 cap,capsule
+Itraconazole,100mg,capsule
+Pregabalin,75mg,capsule
+Clotrimazole,1%,cream
+Ketoconazole,2%,cream
+Mupirocin,2%,cream
+Betamethasone,0.1%,cream
+Hydrocortisone,1%,cream
+Silver Sulfadiazine,1%,cream
+Terbinafine,1%,cream
+Fusidic Acid,2%,cream
+Adapalene,0.1%,cream
+Diclofenac,1%,gel
+Volini Pain Relief,30g,gel
+Clindamycin,1%,gel
+Benzoyl Peroxide,2.5%,gel
+Aloe Vera Soothing,100g,gel
+Lidocaine,2%,gel
+Metronidazole,1%,gel
+Arnica Relief,50g,gel
+Vitamin C Facial,10%,serum
+Niacinamide,10%,serum
+Hyaluronic Acid,2%,serum
+Salicylic Acid,2%,serum
+Retinol,0.3%,serum
+Minoxidil Topical,5%,serum
+Carboxymethylcellulose Eye,0.5%,drops
+Moxifloxacin Eye,0.5%,drops
+Tobramycin Eye,0.3%,drops
+Ofloxacin Ear,0.3%,drops
+Xylometazoline Nasal,0.1%,drops
+Saline Nasal,0.9%,drops
+Vitamin D3 Oral,400IU/ml,drops
+Paracetamol Oral,100mg/ml,drops
+Insulin Glargine,100IU/ml,injection
+Insulin Regular,40IU/ml,injection
+Ceftriaxone,1g,injection
+Pantoprazole IV,40mg,injection
+Diclofenac,75mg/3ml,injection
+Tetanus Toxoid,0.5ml,injection
+Salbutamol,100mcg,inhaler
+Budesonide,200mcg,inhaler
+Formoterol Budesonide,6mcg/200mcg,inhaler
+Ipratropium,20mcg,inhaler
+Levosalbutamol,50mcg,inhaler
+Povidone Iodine,5%,ointment
+Neomycin Bacitracin,10g,ointment
+Mupirocin,2%,ointment
+White Petrolatum,50g,ointment
+Tacrolimus,0.1%,ointment
+Zinc Oxide,15%,ointment

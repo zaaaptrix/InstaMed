@@ -1,0 +1,17 @@
+{
+  "name": "InstaMed",
+  "short_name": "InstaMed",
+  "description": "Find medicines in nearby medical stores and send pickup reservation requests.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f9f8",
+  "theme_color": "#0f5c4d",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

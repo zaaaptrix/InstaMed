@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: instamed-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: instamed
+      POSTGRES_PASSWORD: instamed
+      POSTGRES_DB: instamed
+    ports:
+      - "5432:5432"
+    volumes:
+      - instamed_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U instamed -d instamed"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  instamed_pgdata:

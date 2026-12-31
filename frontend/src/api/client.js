@@ -77,7 +77,7 @@ export async function apiRequest(path, options = {}) {
     });
   } catch {
     throw new ApiError(
-      "Could not reach the server. Make sure the backend is running.",
+      "Service is waking up or temporarily unavailable. Please wait a moment and try again.",
       0
     );
   }

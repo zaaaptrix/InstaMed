@@ -32,12 +32,13 @@ export default function Home() {
   const [shops, setShops] = useState([]);
   const [loadingShops, setLoadingShops] = useState(true);
   const [shopsError, setShopsError] = useState("");
+  const [reloadKey, setReloadKey] = useState(0);
   const [hoveredShopId, setHoveredShopId] = useState(null);
 
   // Sync user's saved default location if no session pin was chosen yet
   useEffect(() => {
     setLoc((prev) => {
-      if (prev.label !== "Connaught Place (demo default)") return prev;
+      if (prev.label !== "Connaught Place, New Delhi") return prev;
       if (
         typeof user?.default_latitude === "number" &&
         typeof user?.default_longitude === "number"
@@ -78,7 +79,7 @@ export default function Home() {
     return () => {
       active = false;
     };
-  }, [loc.latitude, loc.longitude, radiusKm]);
+  }, [loc.latitude, loc.longitude, radiusKm, reloadKey]);
 
   const goToSearch = (rawQuery) => {
     const cleaned = rawQuery.trim();
@@ -236,8 +237,15 @@ export default function Home() {
         </div>
 
         {shopsError && (
-          <div className="rounded-xl bg-coral-soft border border-coral-border px-4 py-3 text-xs text-[#803017]">
-            {shopsError}
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-coral-soft border border-coral-border px-4 py-3 text-xs text-[#803017]">
+            <span>{shopsError}</span>
+            <button
+              type="button"
+              onClick={() => setReloadKey((k) => k + 1)}
+              className="btn-tactile rounded-lg border border-coral-border bg-white hover:bg-coral hover:text-white px-3 py-1 font-semibold text-coral cursor-pointer"
+            >
+              Try again
+            </button>
           </div>
         )}
 

@@ -4,7 +4,7 @@ const STORAGE_KEY = "instamed_search_loc";
 export const FALLBACK_LOCATION = {
   latitude: 28.6315,
   longitude: 77.2167,
-  label: "Connaught Place (demo default)",
+  label: "Connaught Place, New Delhi",
 };
 
 export function loadActiveLocation(user) {

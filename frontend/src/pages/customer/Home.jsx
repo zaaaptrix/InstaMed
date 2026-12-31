@@ -117,9 +117,6 @@ export default function Home() {
               <Sparkles className="w-3 h-3" />
               Live Nearby Inventory
             </span>
-            <span className="font-mono text-[11px] text-white/70">
-              No login needed to search
-            </span>
           </div>
 
           <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.08]">
